@@ -1,112 +1,112 @@
 [[alsa]]
 arch = "aarch64"
-git-tree-sha1 = "ba46ec440f0ffaddde64bdecc8967475248ca636"
+git-tree-sha1 = "aeef5cebbe99a493b4cc3707024fcce22c42c662"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "6ba502c921590f73b5aac298f125d15e0d95e14bdbc9a917436dc037fc86b3c6"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.aarch64-linux-gnu.tar.gz"
+    sha256 = "27e7a2d503110321f8d05f4b98aa539362cda0a2b48c5b7a5c80a3ee769fd6af"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.aarch64-linux-gnu.tar.gz"
 [[alsa]]
 arch = "aarch64"
-git-tree-sha1 = "b0882e0eec8d28f97f89157ce115a38634654030"
+git-tree-sha1 = "b32b29d776083f45e17f8d1eda599cb7202d7a0e"
 libc = "musl"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "fe6169784e7d351ed625ae03b4f7e7fb9f76c371204a2581505860fe65dfe879"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.aarch64-linux-musl.tar.gz"
+    sha256 = "256fdc087f34ddc84c1e52716200fde11e690552a85878ef836e16395ed97e26"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.aarch64-linux-musl.tar.gz"
 [[alsa]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "0f6994501b0742d582c6110c262da41ef3bbec1e"
+git-tree-sha1 = "1419a97de8202198a470dedabbfe1d5d23bfda15"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "7eab01b4709bb57d5536044e7ac3227d7c27a5b77d136f869da6a7a4ed393ffa"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "4da3aff2b6d6c8537a1f1a89834e50cbf1f0bbf0dd8b7db6122a84332aad9a9f"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv6l-linux-gnueabihf.tar.gz"
 [[alsa]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "7f41f9e6c2c45b479b41ec3100b35707414da3af"
+git-tree-sha1 = "c544866c178e2118bc8fa5080139a07ea92667f2"
 libc = "musl"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "10f301cadff44bbc62347af5d743aae63123f97e26d8d16c42713fd9b3363baa"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "3c7b97ccc6f53ecbaa9839807280beaae3fd474a6f872ddbf3a916ee0fbcca77"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv6l-linux-musleabihf.tar.gz"
 [[alsa]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "76eba32988ebc27bb6fecc2d98276f085e8a6438"
+git-tree-sha1 = "cc0224d5bb72ae053aa9ff701a3f8aa45049b074"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "ca53e3b5cf63bfe91af6a8ae0f86bfaf5e8c6ce79ab7f48d51172b40cedd4905"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "4072faacc04c880e760aebbd22e8437185eea45cf77c06469a98dadc0dc74d80"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv7l-linux-gnueabihf.tar.gz"
 [[alsa]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "c928b20cd684d699f4a5307979dd3bb20a33aef9"
+git-tree-sha1 = "b0c0b9372b55a9f169d53baa9a1f0a4c5e96b392"
 libc = "musl"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "de49834e21bb1956fc5ce7cd44c7ea1deb76733c279d1298ba8ad3276f690dc3"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "0c0a63600e218dc7a5e35a9b9fffea62ed13ec496fa0fece33bd587c31ee67ea"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.armv7l-linux-musleabihf.tar.gz"
 [[alsa]]
 arch = "i686"
-git-tree-sha1 = "7ba015e18ddee11def0cb5ee37cf4f89875e3b54"
+git-tree-sha1 = "c6d6077fae752684ebc1081a3835924b6f591be2"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "b589c7a0d9bf9fb4cffa8008e53bb9496813aafa79f1d3fad3807252cf27b770"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.i686-linux-gnu.tar.gz"
+    sha256 = "a58f2805f12d750327dfe5af52b3f255e1cc8e6076d0ab9e28bccf97cb6514fe"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.i686-linux-gnu.tar.gz"
 [[alsa]]
 arch = "i686"
-git-tree-sha1 = "0cb5377cfd4990089cb9b9bca51a22e3a69873f2"
+git-tree-sha1 = "3dfbeea50c8977be85309a8cb1a9eca0f41a55c0"
 libc = "musl"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "6fc2bc314d5a1094f0819eacc77fe263ddab1c074a83876b8876303eac44b3e1"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.i686-linux-musl.tar.gz"
+    sha256 = "4bccbd2b2b89a59b851e384a7124202a3359101b8a24be4437debab190e600a0"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.i686-linux-musl.tar.gz"
 [[alsa]]
 arch = "powerpc64le"
-git-tree-sha1 = "9a3f2626327b84c74c11c69c034437b50f7b1c2a"
+git-tree-sha1 = "f887e2d4ad7c74ab96648d80d78f2f443b6b9e52"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "c6cd1539c5b412ed47b94f20e0282dfef1e0e9fe4c3958bebf85e0c338f28082"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "a9f6b92649224417b8d6db54cb72b8bee6faf3baf4af76191e032ca6b944bbd1"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.powerpc64le-linux-gnu.tar.gz"
 [[alsa]]
 arch = "riscv64"
-git-tree-sha1 = "dedad3aef33596c8327c4e1ef15ac7380aee7453"
+git-tree-sha1 = "c88d2441a164fe09f352851a4449ba38b9a0cf8f"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "ccb4cd7f81ae8dfc1bf0c05634efe87b1e137d58079845f25e2f88971bc1cf44"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.riscv64-linux-gnu.tar.gz"
+    sha256 = "ebceac97689390e03db6aa3b6cae447d0a5f7ec779ea1a3d55cd4a51efe76164"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.riscv64-linux-gnu.tar.gz"
 [[alsa]]
 arch = "x86_64"
-git-tree-sha1 = "bc658c17d8e2add3e3134c4b1075d1386cb5418e"
+git-tree-sha1 = "86f5f32ea71eba7c38736a4a9cf49b556f0d8379"
 libc = "glibc"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "b6c26bc60082a2667cf306593966637ebfaa69a8cc6397fcd57bb63d5c95bea6"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.x86_64-linux-gnu.tar.gz"
+    sha256 = "3b1036cc49872b404e6674c5848baad1851667c746256e0f5504b72350989138"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.x86_64-linux-gnu.tar.gz"
 [[alsa]]
 arch = "x86_64"
-git-tree-sha1 = "e4b296adc9539d5d003d83280f923acd6fc1b0e6"
+git-tree-sha1 = "b3960d7456477b6da8358b109344b34198d64a87"
 libc = "musl"
 os = "linux"
 
     [[alsa.download]]
-    sha256 = "55836fc1bfd247755aec2c70a6caa0b79e3f1bda7d33dea6640fe9d9c2b41fdf"
-    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.15+0/alsa.v1.2.15.x86_64-linux-musl.tar.gz"
+    sha256 = "c345f80a08ec853b6eb81d98e65803f433978dc41ff5f0411934a3c8668110af"
+    url = "https://github.com/JuliaBinaryWrappers/alsa_jll.jl/releases/download/alsa-v1.2.16+0/alsa.v1.2.16.x86_64-linux-musl.tar.gz"
